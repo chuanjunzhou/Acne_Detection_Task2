@@ -21,6 +21,42 @@ In addition, Grad-CAM is used to visualize model attention on DermNet examples.
 
 ---
 
+## Recovering Data and Outputs After Clone
+
+This repository does **not** include the large dataset folders, generated patch datasets, or trained model outputs.  
+To keep the repository lightweight, the following folders were removed from Git tracking and added to `.gitignore`:
+
+- `data/`
+- `part2_data/`
+- `outputs/`
+
+If you clone this repository on a new machine, you will need to recreate these folders locally.
+
+### Why these folders are missing
+
+They were removed from tracking with:
+
+```bash
+git rm -r --cached data
+git rm -r --cached part2_data
+git rm -r --cached outputs
+
+---
+
+## Copying ACNE04 from Part 1 into Part 2
+
+If you already downloaded and used ACNE04 in **Part 1**, you do **not** need to download it again.  
+You only need to copy the dataset folder from your Part 1 project into your Part 2 project.
+
+### Source folder from Part 1
+
+Copy this folder:
+
+```text id="r33o7a"
+acne_detection/data/acne04_yolo
+
+---
+
 ## Folder Structure
 
 A recommended project structure is:
